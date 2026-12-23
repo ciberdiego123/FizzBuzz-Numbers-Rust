@@ -11,7 +11,8 @@ pub fn convert(number: u32) -> String {
 }
 
 fn is_multiple_of_or_contains(number: u32, digit: u8) -> bool {
-    number.is_multiple_of(digit.into()) || number.to_string().contains(&digit.to_string())
+    let digit_char = char::from(b'0' + digit);
+    number.is_multiple_of(digit.into()) || number.to_string().contains(digit_char)
 }
 
 #[cfg(test)]
