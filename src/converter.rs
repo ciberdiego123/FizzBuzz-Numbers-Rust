@@ -10,8 +10,8 @@ pub fn convert(number: u32) -> String {
     }
 }
 
-fn is_multiple_of_or_contains(number: u32, digit: u32) -> bool {
-    number.is_multiple_of(digit) || number.to_string().contains(&digit.to_string())
+fn is_multiple_of_or_contains(number: u32, digit: u8) -> bool {
+    number.is_multiple_of(digit.into()) || number.to_string().contains(&digit.to_string())
 }
 
 #[cfg(test)]
